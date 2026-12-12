@@ -1,0 +1,11 @@
+.neon
+node_modules/
+.env.local
+
+certificates
+
+.next/
+.vercel
+
+.vercel
+.env*

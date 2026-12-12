@@ -1,0 +1,57 @@
+- QR generator 
+- open portal  
+- admin portal 
+- 300 
+- after noon 12 
+
+
+
+
+so my client has a requirement 
+he organizes meet up events for insta influencers 
+
+
+we want to develop a qr based registration and attendance system . just 
+two portals , open and admin 
+
+superAdmin Portal:
+	- post new event 
+		event name 
+		location 
+		gmap link 
+		time 
+		venue 
+		date
+		etc..... (add something if needed ) 
+		set members limit (example max 300)
+		upload approved members list 
+	approved list should be able to copy and past a single colum of csv rather than uploading to save storage size 
+
+	- qr scanner to scan id and mark attendance for the event 
+	- show registered vs attended live data 
+	- create admin users , where they can only scan for attendance for particular event they were assigned
+
+open portal :
+	- register (only members from approved list )
+		Name :(as per aadhar)
+
+		Insta id link:
+
+		Whatsapp Number:
+
+		Bank account number:
+
+		Account Holder name:
+
+		Bank IFSC code:
+
+		Branch Name:
+	
+	- download id card (with qr in it )
+	- view id card if registered 
+
+
+
+database we are going to use is postgress(neon db
+
+tech stack should be node js 
